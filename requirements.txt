@@ -1,0 +1,4 @@
+mcp>=1.2,<2
+pytest>=8
+# optional, only for the LLM planner on unknown jobs:
+# anthropic>=0.40

@@ -1,0 +1,10 @@
+[
+ {"id":"ACT-100","name":"Release switchgear for fabrication","needed_by":"2026-12-31","review_days":14},
+ {"id":"ACT-110","name":"Release transformers for fabrication","needed_by":"2027-01-31","review_days":14},
+ {"id":"ACT-120","name":"Fire pump room rough-in","needed_by":"2027-01-10","review_days":14},
+ {"id":"ACT-130","name":"Generator pad and connections","needed_by":"2026-12-24","review_days":14},
+ {"id":"ACT-140","name":"Duct insulation start","needed_by":"2027-02-15","review_days":7},
+ {"id":"ACT-150","name":"Panelboard release","needed_by":"2027-02-01","review_days":10},
+ {"id":"ACT-160","name":"Lighting release","needed_by":"2027-03-01","review_days":7},
+ {"id":"ACT-300","name":"480 V switchgear on site","needed_by":"2027-12-15","review_days":0}
+]

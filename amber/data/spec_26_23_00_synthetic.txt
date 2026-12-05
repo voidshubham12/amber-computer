@@ -1,0 +1,6 @@
+# SYNTHETIC SPEC EXCERPT - Section 26 23 00 Low-Voltage Switchgear (invented for the demo; not a real project spec)
+2.1.A REQ voltage_v == 480
+2.2.B REQ bus_rating_a >= 3000
+2.3.B REQ sccr_ka >= 65
+2.4.A REQ enclosure in NEMA 1|NEMA 3R
+2.5.A REQ ul_listed == true

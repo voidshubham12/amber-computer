@@ -1,0 +1,26 @@
+{
+ "_note": "ALL DATA IN THIS FILE IS SYNTHETIC. Vendors, prices and histories are invented for the demo and are not real.",
+ "budgets": {"Project Alpha": 250000},
+ "vendors": [
+  {"id":"V-A","name":"Vendor A (synthetic)","category":"switchgear_480v","contact":"sales@vendor-a.example.test"},
+  {"id":"V-B","name":"Vendor B (synthetic)","category":"switchgear_480v","contact":"sales@vendor-b.example.test"},
+  {"id":"V-C","name":"Vendor C (synthetic)","category":"switchgear_480v","contact":"sales@vendor-c.example.test"},
+  {"id":"V-D","name":"Vendor D (synthetic)","category":"switchgear_480v","contact":"sales@vendor-d.example.test"}
+ ],
+ "bids": [
+  {"vendor_id":"V-A","item":"switchgear_480v","price":238000,"freight":6000,"freight_included":false,"quoted_lead_weeks":30,
+   "submittal_data":{"voltage_v":480,"bus_rating_a":3000,"sccr_ka":65,"enclosure":"NEMA 1","ul_listed":true}},
+  {"vendor_id":"V-B","item":"switchgear_480v","price":221000,"freight":5000,"freight_included":false,"quoted_lead_weeks":22,
+   "submittal_data":{"voltage_v":480,"bus_rating_a":3000,"sccr_ka":50,"enclosure":"NEMA 1","ul_listed":true}},
+  {"vendor_id":"V-C","item":"switchgear_480v","price":249500,"freight":0,"freight_included":true,"quoted_lead_weeks":26,
+   "submittal_data":{"voltage_v":480,"bus_rating_a":4000,"sccr_ka":65,"enclosure":"NEMA 3R","ul_listed":true}},
+  {"vendor_id":"V-D","item":"switchgear_480v","price":232000,"freight":4000,"freight_included":false,"quoted_lead_weeks":24,
+   "submittal_data":{"voltage_v":480,"bus_rating_a":3000,"enclosure":"NEMA 1","ul_listed":true}}
+ ],
+ "history_weeks": {
+  "V-A": [28,31,33,30,36,29,32],
+  "V-B": [20,22,23,21,24],
+  "V-C": [25,27,26,30,24,28],
+  "V-D": [20,35,22]
+ }
+}

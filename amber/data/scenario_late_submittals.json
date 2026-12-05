@@ -1,0 +1,7 @@
+[
+ {"day":0,"type":"tool_outage","tool":"send_email","count":1,"note":"email gateway hiccup on the first send"},
+ {"day":1,"type":"vendor_reply","submittal":"SUB-011","from":"submittals@vendor-a.example.test","body":"Revised drawings attached, submitted today."},
+ {"day":2,"type":"vendor_reply","submittal":"SUB-014","from":"submittals@vendor-f.example.test","body":"We will submit by 2026-12-14."},
+ {"day":3,"type":"vendor_reply","submittal":"SUB-017","from":"submittals@vendor-h.example.test","body":"Can you resend the request? Not sure what this refers to."},
+ {"day":4,"type":"schedule_slip","activity":"ACT-130","days":-4,"note":"generator pad needed 4 days earlier"}
+]
